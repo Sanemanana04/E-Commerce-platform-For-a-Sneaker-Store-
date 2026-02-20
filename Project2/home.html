@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kicks Korner.plug</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css" />
+    <link rel="stylesheet" href="Homestyle.css">
+    <link rel="stylesheet" href="Contactus_style.css">
+</head>
+<body>
+
+ <!--Navigation bar-->
+    <nav>
+        <div class="topnav">
+          <img src="sneakerwhite.png" alt="">
+
+           <div class="nav-links" id="nav_links">
+             <a href="#"><img src="home-page.png" alt="" >Home</a>
+
+             <div class="nav-products">
+                  <a href="#"  data-target="product"><img src="footwearICON.png" alt="Products" >Products</a>
+             </div>
+             
+             <a href="#" data-target="contact_us"><img src="contact.png" alt="Contact_us" >contact Us</a>
+             <a href="login.php"><img src="login.png" alt="" >Log in</a>
+           </div> 
+
+           <div class="hamburger" id="hamburger">
+             &#9776;
+           </div>
+
+        </div>
+    </nav>
+ 
+ <!--About us section-->
+    <section class="box">
+     <div class="aboutus">
+      <h1>About Our Company</h1>
+        <p>Kicks Korner.plug is a reputable sneaker shop that specializes in selling authentic and high-quality sneakers.
+           Known for its dedication to genuine products, 
+           the store prides itself on offering a wide range of popular 
+           and exclusive sneaker brands that cater to enthusiasts and casual buyers alike. 
+           Whether you're looking for the latest releases or classic designs,
+            Kicks Korner.plug ensures that each pair is verified for authenticity, 
+            giving customers peace of mind when making their purchase. 
+            The shop's commitment to customer satisfaction is reflected in its attentive service and knowledgeable staff,
+             who are always ready to assist with any inquiries or recommendations.
+              With a passion for footwear and a keen eye for trends,
+           Kicks Korner.plug is a go-to destination for sneaker aficionados.
+          </p>
+         <button class="btn" data-target="product" >Shop now</button>
+     </div>
+    </section>
+
+ <!--Products section-->  
+    <section class="products" id="product">
+        <h2 class="section-title">Our Products</h2>
+
+        <br>
+                <div class="product_filters" id="buttons">
+                      <button class="filter-btn active" data-filter="all">All</button>
+                      <button class="filter-btn" data-filter="nike">Nike</button>
+                      <button class="filter-btn" data-filter="adidas">Adidas</button>
+                      <button class="filter-btn" data-filter="new balance">New Balance</button>
+                </div>
+          </div>
+        <br>
+
+     <div id="our-products" class="product-gallery">
+        <div class="product-grid">
+
+            <div class="product_card" data-category="nike">
+                <div class="product-img-card">
+                 <div class="image-container">
+                     <img src="pictures\hamza-nouasria-M3VaAn82XzU-unsplash.jpg" alt="Nike Jordan" class="product-img" width="450" height="500" loading="lazy" onload="this.classList.add('loaded')">
+                         <div class="loading-spinner"></div>
+                 </div>
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title" id="itemlist">Nike Dunk Low</h3>
+                    <p class="product-desc">The Dunk Low pairs its iconic colour-blocking with premium materials and plush padding for game-changing comfort that lasts. <br>The styling possibilities are endless—how will you wear your Dunks?</p>
+                    <p class="product-price">R2 399.99</p>
+                   
+                </div>
+            </div>
+        
+
+            <div class="product_card" data-category="nike">
+                <div class="product-img-card"  >
+                  <div class="image-container">
+                     <img src="pictures/ox-street-Na5ZudYCQAs-unsplash.jpg" alt="Nike Air Jordan" class="product-img" width="450" height="500" loading="lazy" onload="this.classList.add('loaded')" >
+                         <div class="loading-spinner"></div>
+                  </div>
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title" id="itemlist">Nike Air Jordan x off white</h3>
+                    <p class="product-desc">The OFF-WHITE x Wmns Air Jordan 4 SP 'Sail' is adeconstructed, off-white leather sneaker with semi-translucent detailing on its classic basketball silhouette. </p>
+                    <p class="product-price">R44 999,99</p>
+                </div>
+            </div>
+
+            <div class="product_card" data-category="adidas" >
+                <div class="product-img-card">
+                 <div class="image-container"> 
+                     <img src="pictures\adidas-taekwondo-mei-black-white-jr7031-1100x1100_3919x3919.jpg" alt="Adidas Taekwondo" class="product-img" width="450" height="500" loading="lazy" onload="this.classList.add('loaded')"> 
+                         <div class="loading-spinner"></div>
+                 </div>
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title" id="itemlist">Adidas Taekwondo Mei</h3>
+                    <p class="product-desc">Inspired by a ballet flat from the '00s, these adidas Taekwondo Mei shoes have been transformed into a fresh look for today</p>
+                    <p class="product-price">R2 999,99</p>
+                   
+                </div>
+            </div>
+
+
+            <div class="product_card" data-category="new balance">
+                <div class="product-img-card"> 
+                 <div class="image-container">
+                    <img src="pictures/new-balance-2010-brighton-grey-linen-u2010tto.jpg.webp" alt="New Balance" class="product-img" width="450" height="500" loading="lazy" onload="this.classList.add('loaded')">
+                         <div class="loading-spinner"></div>
+                 </div>
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title" id="itemlist">New Balance 9060</h3>
+                    <p class="product-desc">Premium running shoes with ENCAP midsole technology for support.
+                        The 9060 is a new expression of the refined style and innovation-led design of the classic 99X series. </p>
+                    <p class="product-price">R3 199,99</p>
+                </div>
+            </div>
+
+                        
+            <div class="product_card" data-category="adidas">
+                <div class="product-img-card" >
+                 <div class="image-container">
+                     <img src="pictures\bad-bunny-adidas-gazelle-wonder-clay-js5052-02-1100x688.jpg " alt="Adidas Gazelle Wonder" class="product-img" width="450" height="500" loading="lazy" onload="this.classList.add('loaded')" >
+                         <div class="loading-spinner"></div>
+                 </div>
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title" id="itemlist">Adidas Gazelle Wonder</h3>
+                    <p class="product-desc">A retro design from the archives, the shoes are crafted with suede in vibrant colors for a statement look. Signature details like the serrated 3-Stripes and T-toe nod to the shoe's sport heritage</p>
+                    <p class="product-price">R2 599.99</p>
+                   
+                </div>
+            </div>
+        
+
+            <div class="product_card" data-category="new balance" >
+                <div class="product-img-card" >
+                 <div class="image-container">
+                   <img src="pictures\newbalancews327al_nb_02_i.webp" alt="New Balance 327" class="product-img" width="450" height="500" loading="lazy" onload="this.classList.add('loaded')">
+                        <div class="loading-spinner"></div>
+                  </div>      
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title" id="itemlist">New Balance 327</h3>
+                    <p class="product-desc">Iconic lifestyle sneakers with superior cushioning and support.
+                        Inspired by several running shoes, this model is a standout for us because of its classic yet contemporary vibe.
+                    </p>
+                    <p class="product-price">R2 500,00</p>
+                </div>
+            </div>
+
+            <div class="product_card" data-category="nike">
+                <div class="product-img-card" >
+                 <div class="image-container">
+                     <img src=" pictures\nike-collection-sneakers-2025-18-1100x733.jpg" alt="Nike " class="product-img" width="450" height="500" loading="lazy" onload="this.classList.add('loaded')"> 
+                         <div class="loading-spinner"></div>
+                 </div>
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title" id="itemlist">Nike Air Max Pus </h3>
+                    <p class="product-desc">Nike Air Max Plus sneaker is<br> A breathable mesh outer is supported by TPU spines for comfort and strength.</p>
+                    <p class="product-price">R2 999,99</p>
+                   
+                </div>
+            </div>
+
+
+            <div class="product_card" data-category="adidas">
+                <div class="product-img-card" >
+                 <div class="image-container">
+                    <img src="pictures\preview-adidas-samba-green-snakeskin-jr8848-3-1100x688.jpg" alt="" class="product-img" width="450" height="500" loading="lazy" onload="this.classList.add('loaded')">
+                     <div class="loading-spinner"></div>
+                 </div>
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title" id="itemlist">Adidas Samba snakeskin</h3>
+                    <p class="product-desc">This samba version is designed for lifestyle wear, with a snakeskin-look leather upper and overlays that offer an elevated take on the adidas icon. </p>
+                    <p class="product-price">R1 899.99</p>
+                </div>
+            </div>
+         </div>
+        </div>
+    </section>
+       
+  
+ <!--Scroll hint-->
+    <div class="scroll-hint">
+        <img src="" alt="">
+        <span>Scroll down to see products</span>
+    </div>
+
+<!--Contact_us section-->
+  <footer id="contact_us">
+    <div class="container">
+      <div class="content">
+        <div class="left-side">
+          <div class="address details">
+            <i class="fas fa-map-marker-alt"></i>
+            <div class="topic">Address</div>
+            <div class="text-one">Surkhet, NP12</div>
+            <div class="text-two">Birendranagar 06</div>
+          </div>
+          <div class="phone details">
+            <i class="fas fa-phone-alt"></i>
+            <div class="topic">Phone</div>
+            <div class="text-one">+0098 9893 5647</div>
+            <div class="text-two">+0096 3434 5678</div>
+          </div>
+          <div class="email details">
+            <i class="fas fa-envelope"></i>
+            <div class="topic">Email</div>
+            <div class="text-one">codinglab@gmail.com</div>
+            <div class="text-two">info.codinglab@gmail.com</div>
+          </div>
+        </div>
+        <div class="right-side">
+          <div class="topic-text">Send us a message</div>
+          <p>If any types of quries related to orders or sneakers available, you can send us a message. We would love to hear from you.</p>
+          <form action="#">
+            <div class="input-box">
+              <input type="text" placeholder="Enter your name" />
+            </div>
+            <div class="input-box">
+              <input type="text" placeholder="Enter your email" />
+            </div>
+            <div class="input-box message-box">
+              <textarea placeholder="Enter your message"></textarea>
+            </div>
+            <div class="button">
+              <input type="button" value="Send Now" />
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+ <!--JS script for scroll hint ,scrolling to products and contact_us sections-->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const productsSection = document.querySelector('.products');
+            const aboutSection = document.querySelector('.aboutus');
+            const scrollHint = document.querySelector('.scroll-hint');
+            
+            let lastScrollY = window.scrollY;
+            
+            window.addEventListener('scroll', function() {
+                // Show/hide scroll hint
+                if (window.scrollY > 80) {
+                    scrollHint.style.opacity = '0';
+                } else {
+                    scrollHint.style.opacity = '1';
+                }
+                
+                // Determine scroll direction
+                const scrollDirection = window.scrollY > lastScrollY ? 'down' : 'up';
+                
+                if (scrollDirection === 'down' && window.scrollY > 90) {
+                    productsSection.classList.add('scrolled-up');
+                    aboutSection.style.transform = 'translateY(-100px)';
+                } else if (scrollDirection === 'up' || window.scrollY <= 90) {
+                    productsSection.classList.remove('scrolled-up');
+                    aboutSection.style.transform = 'translateY(0)';
+                }
+                
+                lastScrollY = window.scrollY;
+            });
+
+
+            //Scrolling to elements with data-target to products section
+            // Get all elements with data-target attribute
+            const scrollTriggers = document.querySelectorAll('[data-target="product"]');
+           const Contact_scrollTriggers = document.querySelectorAll('[data-target="contact_us"]');
+           const contactus_Section = document.getElementById('contact_us');
+            const productSection = document.getElementById('product');
+            
+            // Add click event to each trigger
+            scrollTriggers.forEach(trigger => {
+                trigger.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Scroll to products section with smooth behavior
+                    productSection.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                });
+            });
+          
+            //Scrolling to elements with data-target to contact_us section
+          Contact_scrollTriggers.forEach(triggers => {
+                triggers.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Scroll to contact_us section with smooth behavior
+                    contactus_Section.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                });
+            }); 
+
+        });
+
+    </script>
+
+ <script src="hamburgermenu_home.js"></script>
+ <script src="filter.js"></script>
+</body>
+</html>
